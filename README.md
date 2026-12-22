@@ -1,4 +1,4 @@
-<img src="art/header.webp" width="840" alt="SEAL">
+<img src=".github/assets/header.webp" width="840" alt="SEAL">
 
 # SEAL
 
@@ -44,14 +44,14 @@ Report a vulnerability privately, as [the security policy](SECURITY.md) says.
 
 ## Licence
 
-The specification and the vectors are under CC BY 4.0. See [the licence](LICENSE.txt) and [the vectors' notice](vectors/NOTICE.md). [A separate notice](art/NOTICE.md) covers the names in `art`.
+The specification and the vectors are under CC BY 4.0. See [the licence](LICENSE.txt) and [the vectors' notice](vectors/NOTICE.md). [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
 
 ## Part of Checkable Law
 
 VLRS and VCRS use SEAL, and Checkable CLI checks a seal:
 
-<a href="https://github.com/checkablelaw/vlrs"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-vlrs-dark.png"><img src="art/wordmark-vlrs-light.png" height="50" alt="VLRS"></picture></a>
-<a href="https://github.com/checkablelaw/vcrs"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-vcrs-dark.png"><img src="art/wordmark-vcrs-light.png" height="50" alt="VCRS"></picture></a>
-<a href="https://github.com/checkablelaw/cli"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-cli-dark.png"><img src="art/wordmark-cli-light.png" height="50" alt="Checkable CLI"></picture></a>
+<a href="https://github.com/checkablelaw/vlrs"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/wordmark-vlrs-dark.png"><img src=".github/assets/wordmark-vlrs-light.png" height="50" alt="VLRS"></picture></a>
+<a href="https://github.com/checkablelaw/vcrs"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/wordmark-vcrs-dark.png"><img src=".github/assets/wordmark-vcrs-light.png" height="50" alt="VCRS"></picture></a>
+<a href="https://github.com/checkablelaw/cli"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/wordmark-cli-dark.png"><img src=".github/assets/wordmark-cli-light.png" height="50" alt="Checkable CLI"></picture></a>
 
 [Read the guides](https://checkablelaw.org/docs) or see [all standards and tools](https://github.com/checkablelaw).
