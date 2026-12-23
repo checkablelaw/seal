@@ -2,7 +2,7 @@
 
 # SEAL
 
-SEAL is the fingerprint, the canonical JSON and the statement that two standards rest on: the [Verified Claimant Register Standard](https://github.com/checkablelaw/vcrs) (VCRS) and the [Verified Legal Reference Standard](https://github.com/checkablelaw/vlrs) (VLRS).
+SEAL is the fingerprint, the canonical JSON and the statement that two standards rest on: the [Verified Claimant Register Standard](https://checkablelaw.org/standards/vcrs) (VCRS) and the [Verified Legal Reference Standard](https://checkablelaw.org/standards/vlrs) (VLRS).
 
 A seal shows that a file is identical to one that existed no later than the time it records. It doesn't show who made or sent the file, or that what the file says is true. It isn't an electronic seal, an electronic signature or a qualified time stamp under the EU eIDAS Regulation.
 
