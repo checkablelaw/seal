@@ -44,7 +44,7 @@ Report a vulnerability privately, as [the security policy](SECURITY.md) says.
 
 ## Licence
 
-The specification and the vectors are under CC BY 4.0. See [the licence](LICENSE.txt) and [the vectors' notice](vectors/NOTICE.md). [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
+The specification, the vectors and our other text in this repository are under CC BY 4.0. See [the licence](LICENSE.txt) and [the vectors' notice](vectors/NOTICE.md). The commands in this README's code blocks are under [the Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
 
 ## Part of Checkable Law
 
